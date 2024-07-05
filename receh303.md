@@ -1,0 +1,1 @@
+Pendidikan atau edukasi adalah usaha dasar terencana untuk mewujudkan suasana belajar dan proses pembelajaran agar peserta didik secara aktif mengembangkan pengetahuan. dan hanya di [RECEH303](https://ketuatusagaru.com/)tempat belajar terlengkap 
